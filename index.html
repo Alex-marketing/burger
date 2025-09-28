@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <title>Burger</title>
+  <link rel="stylesheet" href="/styles/main.css">
+  <script src="/scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a href="/" class="header__logo" aria-label="'Home" title="Home">
+        <img src="/icons/logo.png" alt="" height="40" width="56" class="header__logo-image">
+      </a>
+      <div class="header__overlay">
+        <nav class="header__menu" id="header__nav-menu">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a href="/" class="header__menu-link">HOME</a>
+            </li>
+            <li class="header__item">
+              <a href="/" class="header__link">PAGES</a>
+            </li>
+            <li class="header__item">
+              <a href="/" class="header__link">OUR OFFER</a>
+            </li>
+            <li class="header__item">
+              <a href="/" class="header__link">PRICING</a>
+            </li>
+            <li class="header__item">
+              <a href="/" class="header__link">SHOP</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="header__button btn">ORDER NOW</button>
+      </div>
+      <button class="header__burger-button burger-button visible-mobile" type="button" aria-label="Open menu" title="Open menu" data-js-header-burger-button>
+        <span class="header__burger-button-line"></span>
+        <span class="header__burger-button-line"></span>
+        <span class="header__burger-button-line"></span>
+      </button>
+    </div>
+  </header>
+</body>
+</html>

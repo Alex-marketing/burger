@@ -1,0 +1,42 @@
+@use '../helpers' as *;
+
+.header {
+  margin-top: rem(25);
+
+  &__logo {
+    opacity: 1;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: 1200px) {
+      padding-inline: rem(25);
+    }
+  }
+
+  &__menu-list {
+    display: flex;
+    align-items: center;
+    gap: rem(30);
+  }
+
+  &__burger-button {
+    display: none;
+  }
+
+  &__burger-button-line {
+  }
+
+  &__overlay {
+    display: contents;
+
+    @media (max-width: 760px) {
+      &:not(.is-active) {
+        @include hide;
+      }
+    }
+  }
+}

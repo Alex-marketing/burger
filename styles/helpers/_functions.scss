@@ -1,0 +1,27 @@
+@use 'sass:math';
+
+@function rem($pixel) {
+    @if math.is-unitless($pixel) {
+      @return math.div($pixel, 16)+rem;
+  }
+  @else {
+  @error 'Не используйте единицы измерения при работе с функцией rem()! Передавайте аргументом только числа.'
+    }
+};
+
+@function fluid($max: 100, $min: 10) {
+  $maxViewportWidth: 1140; // укажи максимальную ширину по макет
+  $minViewportWidth: 360; // укажи минимальную ширину по макету
+
+  $maxSize: math.div($max, 16);
+  $minSize: math.div($min, 16);
+  $maxWidth: math.div($maxViewportWidth, 16);
+  $minWidth: math.div($minViewportWidth, 16);
+
+  $slope: math.div(($maxSize - $minSize), ($maxWidth - $minWidth));
+  $yAxisIntersection: (-$minWidth * $slope) + $minSize; // DEEP SEEK Скобки для приоритета операций
+
+  @return clamp(#{$minSize * 1rem},
+  #{$yAxisIntersection * 1rem} + #{$slope * 100vw},
+  #{$maxSize * 1rem});
+}

@@ -1,0 +1,38 @@
+@use 'helpers' as*;
+
+.container {
+  margin: 0 auto;
+  max-width: rem(1140);
+}
+
+.visually-hidden {
+  @include visually-hidden;
+}
+
+.btn {
+  width: rem(165);
+  height: rem(49);
+  color: var(--color-white);
+  background-color: var(--color-orange);
+  border-radius: var(--border-radius);
+
+  &:hover {
+    color: var(--color-orange);
+    background-color: var(--color-white);
+    border: rem(2) solid var(--color-orange);
+  }
+}
+
+
+
+/* .hidden-mobile {
+  @include mobile {
+    display: none !important;
+  }
+}
+
+.visibile-mobile {
+  @include mobile-above {
+    display: none !important;
+  }
+} */

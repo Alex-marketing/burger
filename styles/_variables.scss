@@ -1,0 +1,15 @@
+@use "helpers" as *;
+
+:root {
+  --color-black: #1C1C1C;
+  --color-light-black: #312F30;
+  --color-orange: #F6762C;
+  --color-white: #FFFFFF;
+
+  --container-width: #{rem(1140)}; // ширина контейнера
+  --container-padding-x: #{rem(30)};
+
+  --transition-duration: 0.2s;
+
+  --border-radius: 5%;
+}
