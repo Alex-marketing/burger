@@ -2,6 +2,18 @@
 
 .header {
   margin-top: rem(25);
+  /* хедер становится поверх всей страницы */
+/*   position: absolute;
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 1000; */
+
+  &__overlay {
+    @media (min-width: 767px) {
+      display: contents;
+    }
+  }
 
   &__logo {
     opacity: 1;
@@ -21,22 +33,81 @@
     display: flex;
     align-items: center;
     gap: rem(30);
+
+    @media (max-width: 767px) {
+      position: fixed; /* фиксирется на мобилках*/
+      top: 0; /* закрепляет в 0px от верха */
+      right: -100%; /* уходит направо за экран */
+      width: 40%; /* ширина всей плашки относительно высоты экрана*/
+      height: 100vh; /* высота всей плашки */
+      background-color: var(--color-light-black); /*цвет плашки*/
+      flex-direction: column; /* элементы меню выстраиваются в колонку */
+      padding: rem(80) rem(20) rem(20); /* отступы для меню */
+      box-shadow: -2px 0 10px rgba(0,0,0,0.1); /* тень плашки */
+      transition: right 0.3s ease; /* время анимации скрещивания меню бургер */
+      z-index: 1000; /* чтобы меню всегда было поверх остального контента */
+
+      &.active {
+        right: 0;
+      }
+    }
   }
 
   &__burger-button {
-    display: none;
+    display: none; /* по умолчанию элемент не виден */
+    flex-direction: column; /* палочки находятся к колонну */
+    padding: 5px;
+    background-color: transparent;
+    border: none;
+    z-index: 1001;
+    margin-left: 40%;
+
+    margin-bottom: rem(5);
+
+
+
+    @media (max-width: 767px) {
+      display: flex;  /* появляется бургер меню */
+    }
   }
 
   &__burger-button-line {
+    width: 25px; /* ширина палочек */
+    height: 3px; /* высота палочек */
+    background: var(--color-white); /* цвет палочек */
+    margin: 3px 0; /* отступы */
+    transition: 0.3s; /* плавность перехода */
+
+    /* Медиазапрос для мобильных устройств */
+    @media (max-width: 767px) {
+      &.active:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+      }
+      &.active:nth-child(2) {
+        opacity: 0;
+      }
+      &.active:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+      }
+    }
   }
 
-  &__overlay {
-    display: contents;
+  &__button {
+    @media (max-width: 767px) {
+    }
+  }
 
-    @media (max-width: 760px) {
-      &:not(.is-active) {
-        @include hide;
-      }
+  &__button.active {
+    @media (max-width: 767px) {
+      position: fixed;
+      right: 9%;
+      top: 75%;
+      transition: 0.3s;
+      z-index: 1001;
+      
+      width: 21%;
+      height: 12%;
+      font-size: 14px;
     }
   }
 }

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
   <title>Burger</title>
   <link rel="stylesheet" href="/styles/main.css">
-  <script src="/scripts/main.js" defer></script>
+
 </head>
 <body>
   <header class="header">
@@ -15,7 +15,7 @@
       </a>
       <div class="header__overlay">
         <nav class="header__menu" id="header__nav-menu">
-          <ul class="header__menu-list">
+          <ul class="header__menu-list" id="header-navMenu">
             <li class="header__menu-item">
               <a href="/" class="header__menu-link">HOME</a>
             </li>
@@ -33,14 +33,236 @@
             </li>
           </ul>
         </nav>
-        <button class="header__button btn">ORDER NOW</button>
+        <button class="header__burger-button" id="header-burger" type="button" aria-label="Open menu" title="Open menu">
+          <span class="header__burger-button-line"></span>
+          <span class="header__burger-button-line"></span>
+          <span class="header__burger-button-line"></span>
+        </button>
+        <button class="header__button btn" id="header__button">ORDER NOW</button>
       </div>
-      <button class="header__burger-button burger-button visible-mobile" type="button" aria-label="Open menu" title="Open menu" data-js-header-burger-button>
-        <span class="header__burger-button-line"></span>
-        <span class="header__burger-button-line"></span>
-        <span class="header__burger-button-line"></span>
-      </button>
     </div>
   </header>
+  <main>
+    <section class="welcome">
+      <div class="container">
+        <div class="welcome__container">
+          <div class="welcome__body">
+            <h1 class="welcome__title">FAST FOOD BURGERS</h1>
+            <h2 class="welcome__subtitle">The fastest food, for instant hunger.</h2>
+            <p class="welcome__description">Some food has looked so awful that it's looked like something that the dog's brought home, yet after one mouthful I've been left eating my thoughts, my words & my food and gone back for seconds.</p>
+          </div>
+          <button class="welcome__button btn">ORDER NOW</button>
+        </div>
+      </div>
+
+<!--       <div class="main__background-image ._ibg">
+        <img src="/image/welcome-bg.jpg" alt="">
+      </div> -->
+    </section>
+
+    <section class="food-list">
+      <div class="food-list__container container">
+        <div class="food-list__cards">
+          <div class="food-list__item">
+            <img src="/image/food-list-1.jpg" alt="Chicken Paella" class="food-list__image">
+            <div class="food-list__description">
+              <h3 class="food-list__title">Chicken Paella</h3>
+              <p class="food-list__text">We just don't make and sell food.Good food lorem</p>
+            </div>
+          </div>
+          <div class="food-list__item">
+            <img src="/image/food-list-2.jpg" alt="Taco Del Mar" class="food-list__image">
+            <div class="food-list__description">
+              <h3 class="food-list__title">Taco Del Mar</h3>
+              <p class="food-list__text">Taco Del Mar brings the best out of Mexican cuisine with fresh.</p>
+            </div>
+          </div>
+          <div class="food-list__item">
+            <img src="/image/food-list-3.jpg" alt="Bon Au Pain" class="food-list__image">
+            <div class="food-list__description">
+              <h3 class="food-list__title">Bon Au Pain</h3>
+              <p class="food-list__text">Bon Au Pain is a pioneer in the healthy fast food scene.</p>
+            </div>
+          </div>
+          <div class="food-list__item">
+            <img src="/image/food-list-4.jpg" alt="Pizza Hut." class="food-list__image">
+            <div class="food-list__description">
+              <h3 class="food-list__title">Pizza Hut.</h3>
+              <p class="food-list__text">Although the Pizza Hut Menu Prices have tumbled over the years.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="burger">
+      <div class="burger__container container">
+        <img src="/image/burger.png" alt="image_of_burger" class="burger__image _ibg">
+        <div class="burger__body">
+          <h2 class="burger__title">Burger King</h2>
+          <p class="burger__description">Together with McDonald’s, Burger King has grown to become synonymous with burgers in the US.</p>
+          <div class="burger__prises">
+            <p class="burger__prise-new">$6</p>
+            <p class="burger__prise-old">$8</p>
+          </div>
+          <button class="burger__buton btn">ORDER NOW</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="product">
+      <div class="propuct__container container">
+        <div class="product__cards">
+          <div class="product__item">
+            <div class="product__body">
+              <h4 class="product__title">Dairy Queen</h4>
+              <p class="product__description">Dairy Queen is one of the biggest fast-food.</p>
+              <div class="product__prises">
+                <p class="product__prise-new">$4</p>
+                <p class="product__prise-old">$6</p>
+              </div>
+              <button class="product__buton btn">ORDER NOW</button>
+            </div>
+          </div>
+          <div class="product__item">
+            <div class="product__body">
+              <h4 class="product__title">Pizza Hut</h4>
+              <p class="product__description">Although the Pizza Hut Menu Prices .</p>
+              <div class="product__prises">
+                <p class="product__prise-new">$3</p>
+                <p class="product__prise-old">$7</p>
+              </div>
+              <button class="product__buton btn">ORDER NOW</button>
+            </div>
+          </div>
+          <div class="product__item">
+            <div class="product__body">
+              <h4 class="product__title">Burger King</h4>
+              <p class="product__description">Together with McDonald’s, Burger King.</p>
+              <div class="product__prises">
+                <p class="product__prise-new">$5</p>
+                <p class="product__prise-old">$6</p>
+              </div>
+              <button class="product__buton btn">ORDER NOW</button>
+            </div>
+          </div>
+          <div class="product__item">
+            <div class="product__body">
+              <h4 class="product__title">Papa John’s</h4>
+              <p class="product__description">Papa John’s is one of the most popular fast-food.</p>
+              <div class="product__prises">
+                <p class="product__prise-new">$6</p>
+                <p class="product__prise-old">$8</p>
+              </div>
+              <button class="product__buton btn">ORDER NOW</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback">
+      <div class="container">
+        <div class="feedback__container ">
+          <img src="/image/feedback.png" alt="feedback__image" class="feedback__image _ibg">
+          <blockquote class="feedback__body">
+            <p class="feedback__description">Thanks a lot for the prompt service. Really appreciate. Excellence taste in Every Bite.Add a joy of best Taste. Foodie Moments.</p>
+            <cite class="feedback__title">Adele A. McNeill</cite>
+            <h5 class="feedback__subtitle">AMIRICAN</h5>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="download">
+      <div class="container">
+        <div class="download__container">
+          <h3 class="download__title">Download Our Menu</h3>
+          <div class="download__button btn">
+            <a href="/" download class="download__link">DOWNLOAD</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div class="footer footer">
+    <div class="container">
+      <div class="footer__container">
+        <div class="footer__contacts">
+          <img src="/icons/logo.png" alt="" class="footer__contacts-logo">
+          <div class="footer__contacts-body">
+            <a href="/" class="footer__contacts-email">fastfood_usa@gmail.com</a>
+            <a href="/" class="footer__contacts-site"> www.fastfood_usa.com</a>
+          </div>
+        </div>
+        <div class="footer__menu">
+          <nav class="footer__our-menu">
+            <h4 class="footer__title">Our menu</h4>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="/" class="footer__link">Breakfast</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Lunce</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Dinner</a>
+              </li>
+            </ul>
+          </nav>
+          <nav class="footer__information">
+            <h4 class="footer__title">Information</h4>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="/" class="footer__link">About us</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Testimonial</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Event</a>
+              </li>
+            </ul>
+          </nav>
+          <nav class="footer__useful-links">
+            <h4 class="footer__title">Useful Links</h4>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="/" class="footer__link">About us</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Testimonial</a>
+              </li>
+              <li class="footer__item">
+                <a href="/" class="footer__link">Event</a>
+              </li>
+            </ul>
+          </nav>
+
+        </div>
+        <div class="footer__social">
+          <h4 class="footer__title">Social Handles</h4>
+          <div class="footer__social-body">
+            <a href="/" class="footer__social-link">
+              <img src="/icons/socials/facebook.png" alt="" class="footer__social-image">
+            </a>
+            <a href="/" class="footer__social-link">
+              <img src="/icons/socials/twitter.png" alt="" class="footer__social-image">
+            </a>
+            <a href="/" class="footer__social-link">
+              <img src="/icons/socials/instagram.png" alt="" class="footer__social-image">
+            </a>
+            <a href="/" class="footer__social-link">
+              <img src="/icons/socials/linkedin.png" alt="" class="footer__social-image">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script type="module" src="/scripts/main.js"></script>
 </body>
 </html>

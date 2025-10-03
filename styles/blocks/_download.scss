@@ -1,0 +1,42 @@
+.download {
+  background-color: var(--color-light-black);
+  padding-block: 62px 62px;
+
+  &__container {
+    display: flex;
+    padding-inline: 93px 93px;
+    justify-content: space-between;
+
+    @media (max-width: 755px) {
+      flex-wrap: wrap;
+      justify-content: center;
+      padding-inline: 60px 60px;
+    }
+  }
+
+  &__title {
+    font-size: 40px;
+    text-align: center;
+
+  @media (max-width: 755px) {
+    margin: 0 10px 20px 0;
+  }
+
+  @media (max-width: 755px) {
+    font-size: 35px;
+  }
+
+  }
+
+  &__button {
+    padding: 15px 38px 15px 38px;
+
+    @media (max-width: 755px) {
+ /*      align-self: end; */
+    }
+  }
+
+  &__link {
+    opacity: 1;
+  }
+}

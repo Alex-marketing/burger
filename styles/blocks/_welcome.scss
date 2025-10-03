@@ -1,0 +1,69 @@
+@use '../helpers' as *;
+
+.welcome {
+  background-image: url(/image/welcome-bg-2.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  padding-top:286px;
+  padding-bottom:274px;
+
+  @media (max-width: 1200px) {
+    padding-top: 150px;
+    padding-bottom: 145px;
+  }
+
+  @media (max-width: 1000px) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  @media (max-width: 767px) {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  &__container {
+    padding-right: 620px;
+
+    @media (max-width: 1200px) {
+      padding-right: 51%;
+    }
+
+/*     @media (max-width: 1000px) {
+      padding-right: 450px;
+    } */
+
+  }
+
+  &__title {
+    margin-bottom: 7px;
+  }
+
+  &__subtitle {
+    font-size: 58px;
+    margin-bottom: 37px;
+
+    @media (max-width: 1200px) {
+      font-size: 40px;
+    }
+
+    @media (max-width: 570px) {
+      font-size: 30px;
+    }
+  }
+
+  &__description {
+    margin-bottom: 42px;
+    letter-spacing: 0.5px;
+
+    @media (max-width: 1200px) {
+      font-size: 14px;
+    }
+
+    @media (max-width: 570px) {
+      font-size: 13px;
+    }
+  }
+}

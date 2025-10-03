@@ -1,0 +1,58 @@
+@use '../helpers' as *;
+
+.food-list {
+  background-color: var(--color-black);
+
+  &__container {
+    padding-block: 100px 100px;
+
+    @media (max-width: 767px) {
+      padding-block: 50px 50px;
+    }
+  }
+
+  &__cards{
+    display: flex;
+    gap: 30px;
+
+    @media (max-width: 960px) {
+      display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 450px) {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__image {
+      height: 100%;
+      border-radius: 10px 10px 0 0;
+  }
+
+  &__description {
+    padding: 28px 28px 35px 28px;
+    text-align: center;
+    background-color: var(--color-light-black);
+    height: 100%;
+    border-radius: 0 0 10px 10px;
+
+    @media (max-width: 960px) {
+      padding: 23px 23px 28px 23px;
+    }
+
+    @media (max-width: 550px) {
+      padding: 18px 18px 23px 18px;
+    }
+  }
+
+  &__title {
+    margin-bottom: 13px;
+  }
+}

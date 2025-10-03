@@ -1,0 +1,52 @@
+.feedback {
+  &__container {
+    display: flex;
+    justify-content: space-evenly;
+
+    padding-bottom: 150px;
+
+    @media (max-width: 900px) {
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 765px) {
+      padding-bottom: 100px;
+    }
+  }
+
+  &__image {
+    margin-right: 130px;
+
+    @media (max-width: 900px) {
+      margin-right: 0;
+      flex-shrink: 1;
+    }
+  }
+
+  &__body {
+    text-align: center;
+    width: 368px;
+    padding-top: 192px;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+
+    &::before {
+      content: url(/icons/quote.svg);
+      position: absolute;
+      top: 110px;
+      left: 153px;
+    }
+  }
+
+  &__description {
+    margin-bottom: 27px;
+
+  }
+
+  &__title {
+    margin-bottom: 7px;
+  }
+}
